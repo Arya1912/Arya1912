@@ -1,11 +1,18 @@
 # Hi there, I'm Arya :) 
 
 ## About Me
-I am an aspiring **Data Analyst** currently finishing my **Master’s in Data Analytics**. I specialize in building structured, reproducible data workflows. I don't just find answers; I build the "cookbooks" for how to process, clean, and analyze data efficiently. 
+I am an aspiring **Data Analyst** currently finishing my **Master’s in Data Analytics**. I specialize in building structured, reproducible data workflows. I don't just find answers; My goal is to create reproducible 'cookbooks' that standardize how data is processed, cleaned, and transformed into insights.
 
-* **Education:** Final term, MSc in Data Analytics
+* **Education:** Final term, Master's in Data Analytics
 * **Current Focus:** Building a library of **Data Analysis Toolboxes**
-* **Fun Fact:** I originally studied Electronics & Communication Engineering to be a creator, but I realized my "overthinking" is actually a superpower for deep-dive data analysis!
+* ***Fun Fact:*** *I originally studied Electronics & Communication Engineering to be a creator and then worked as a tester for 2 years, but I realized my "overthinking" is actually a superpower for deep-dive data analysis!*
+
+## Foundational Experience
+*Before my Master's, I spent 2+ years in Technical QA, ensuring the reliability of high-stakes systems.*
+
+* **SDET & System Reliability:** Tested **Order Management Systems (OMS)** and **Credit Union backends**. I bring this "Testing Mindset" to data by building validation checks to catch errors before they reach a dashboard.
+* **Mobile App Testing:** Tested native **Android & iOS** applications. This taught me how to handle device-specific data logs and gave me a "user-first" perspective when designing data dashboards.
+* **Engineering Background:** My degree in **Electronics & Communication Engineering** helps me understand the technical architecture behind the data I analyze.
 
 ## My Technical Toolkit
 
@@ -31,5 +38,5 @@ I am an aspiring **Data Analyst** currently finishing my **Master’s in Data An
 ## How to Connect
 I'm always open to discussing data architecture, new tools, or potential collaborations!
 
-* 💼 **LinkedIn:** [linkedin.com/in/arya-kaippully](https://linkedin.com/in/arya-kaippully)
-* 📧 **Email:** [aryamanikandankaipully@gmail.com](mailto:aryamanikandankaipully@gmail.com)
+* **LinkedIn:** [linkedin.com/in/arya-kaippully](https://linkedin.com/in/arya-kaippully)
+* **Email:** [aryamanikandankaipully@gmail.com](mailto:aryamanikandankaipully@gmail.com)
